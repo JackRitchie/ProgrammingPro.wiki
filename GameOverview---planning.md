@@ -1,1 +1,1 @@
-My game will play like
+My game will play like flappy bird with an object to dodge coming from the right, scrolling through with the player moving a thing to dodge through them
